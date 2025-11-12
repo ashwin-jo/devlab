@@ -1,0 +1,26 @@
+
+
+
+```bash
+git init
+git add .
+git commit -m "initial commit"
+git remote add origin https://github.com/manojmr23/ABC.git
+git push -u origin main
+```
+
+> **If an error occurs**, rename the branch and push again:
+
+```bash
+git branch -m main
+git push -u origin main
+```
+
+### **Create and Push a Feature Branch**
+
+```bash
+git checkout -b feature-branch
+echo "Feature branch update" >> demo.txt
+git add .
+git commit -m "Added demo.txt for pull request test"
+git push origin feature-branch
